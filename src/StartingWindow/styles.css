@@ -6,8 +6,9 @@ body {
   color: var(--text);
   user-select: none;
 
-  /* background-image: url("/assets/darkBluredStartImage.jpg"); */
-  background-image: url("/assets/Start-Image-Ai5.png");
+  /* background-image: url("/assets/Start-Image-Ai5.png"); */
+  /* background-image: url("/assets/Hintergrund_abstrakt_1.jpeg"); */
+  background-image: url("/assets/image.png");
 
   background-size: cover;
   background-position: center;
