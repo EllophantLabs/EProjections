@@ -6,7 +6,7 @@ body {
   color: var(--text);
   user-select: none;
 
-  background-image: url("/assets/image.png");
+  background-image: url("/assets/image.webp");
 
   background-size: cover;
   background-position: center;
